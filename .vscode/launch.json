@@ -1,0 +1,29 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Listen for Xdebug",
+            "type": "php",
+            "request": "launch",
+            "port": 9003
+        },
+        {
+            "name": "Debug current PHP script",
+            "type": "php",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "runtimeExecutable": "C:/php1/php.exe",
+            "port": 9003
+        },
+        {
+            "name": "Debug current PHP script (XAMPP)",
+            "type": "php",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "runtimeExecutable": "C:/xampp/php/php.exe",
+            "port": 9003
+        }
+    ]
+}
