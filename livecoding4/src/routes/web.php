@@ -5,10 +5,7 @@ use App\Http\Controllers\SommeController;
 
 Route::get('/somme/{x}/{y}', [SommeController::class, 'calculer'])
     ->whereNumber(['x', 'y']);
+Route::get('/somme', [SommeController::class, 'calculer']);
 
-Route::view('/hello', 'hello', [
-    'phpVersion' => PHP_VERSION,
-    'laravelVersion' => app()->version(),
-]);
 
-Route::view('/', 'welcome');
+
